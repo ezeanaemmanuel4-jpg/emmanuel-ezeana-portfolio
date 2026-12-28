@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portfolio Editor · Emmanuel Ezeana</title><link rel="stylesheet" href="studio-theme.css"><link rel="stylesheet" href="editor.css"><script src="editor.js" defer></script></head>
+<body><header class="editor-header"><a href="index.html">← Portfolio</a><strong>EE / Portfolio editor</strong></header>
+<main class="editor-shell"><span class="editor-label">STUDIO TOOLS</span><h1>Add a project<span>.</span></h1><p>Upload artwork or use an image link, choose a category, and export your updated gallery.</p>
+<form id="editor-form"><label>Project title<input id="title" required maxlength="120" placeholder="e.g. Summer Campaign"></label>
+<label>Category<select id="category"><option value="graphics">Graphics</option><option value="brand">Brand design</option></select></label>
+<label>Project link<input id="link" type="url" required placeholder="https://www.behance.net/gallery/…"></label>
+<label>Artwork file<input id="file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<label>Or image URL<input id="image-url" type="url" placeholder="https://…"></label>
+<button type="submit">Add to gallery draft</button></form>
+<p id="status" role="status" aria-live="polite"></p><section><h2>Draft projects</h2><div id="drafts"></div><button id="export" type="button" disabled>Download updated studio.js</button>
+<p class="editor-help">To publish, open your GitHub repository, select studio.js, choose the pencil icon, and replace its contents with the downloaded file. Commit the change to main. Keep a copy of the current file before replacing it.</p>
+<a class="repo-link" href="https://github.com/ezeanaemmanuel4-jpg/emmanuel-ezeana-portfolio" target="_blank" rel="noopener">Open GitHub repository ↗</a></section></main></body></html>
